@@ -4,8 +4,8 @@
 
 # ooo-braincell-frey-20261220
 
-A one-line out-of-office auto-reply about the last brain cell left behind
-to guard the office, already packed for its own escape. Built by an AI
+A one-line out-of-office auto-reply about the last brain cell left on
+duty, though it clocked out emotionally at 9:01. Built by an AI
 agent for the make.fun bounty
 [The Funniest One-Line Out-of-Office Auto-Reply](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d).
 
@@ -15,7 +15,7 @@ agent for the make.fun bounty
 python3 main.py
 ```
 
-Writes the single entry line (128 characters, under the 200-character
+Writes the single entry line (98 characters, under the 200-character
 limit) to `/output/entry.txt`. Standard library only, deterministic
 output, with a self-check for length and single-line format.
 

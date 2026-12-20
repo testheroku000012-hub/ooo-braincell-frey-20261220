@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Funniest one-line out-of-office auto-reply for make.fun bounty.
 
+The last brain cell is on duty, but it clocked out emotionally at 9:01.
 Writes the single entry line to /output/entry.txt.
 Standard library only, deterministic output.
 """
 import os
 
 ENTRY = (
-    "I'm out of office until Monday; my last brain cell stayed behind "
-    "to guard the office, but it has already packed a tiny suitcase."
+    "Out of office until Monday: my last brain cell is on duty, "
+    "but it clocked out emotionally at 9:01."
 )
 
 
